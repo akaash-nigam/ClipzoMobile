@@ -1,4 +1,12 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# Clipzo Mobile App
+
+**Create stunning visual content in minutes** - India's #1 mobile design platform for small businesses and content creators.
+
+## Overview
+
+Clipzo Mobile is a React Native Android application that provides an intuitive, mobile-first design experience for creating professional-quality graphics. Built specifically for the Indian market with regional language support and affordable pricing (₹349/year).
+
+This project was bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
 
 # Getting Started
 
